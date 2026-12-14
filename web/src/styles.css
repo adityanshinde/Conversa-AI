@@ -1,0 +1,28 @@
+﻿@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@source "./app";
+@source "./index.html";
+
+@theme {
+  --font-sans: "Segoe UI", ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-slate-100);
+  color: var(--color-slate-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.prose {
+  --tw-prose-body: var(--color-slate-800);
+  --tw-prose-headings: var(--color-slate-900);
+  --tw-prose-links: var(--color-indigo-600);
+}
