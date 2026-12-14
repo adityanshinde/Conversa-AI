@@ -1,0 +1,14 @@
+﻿{
+  "files.watcherExclude": {
+    "**/web/node_modules/**": true,
+    "**/web/.angular/**": true,
+    "**/web/dist/**": true,
+    "**/api/bin/**": true,
+    "**/api/obj/**": true,
+    "**/tests/**/bin/**": true,
+    "**/tests/**/obj/**": true
+  },
+  "files.eol": "\n",
+  "editor.formatOnSave": true,
+  "typescript.preferences.quoteStyle": "single"
+}

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/api/">
+    <Project Path="api/Conversa.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Conversa.Api.Tests/Conversa.Api.Tests.csproj" />
+  </Folder>
+</Solution>

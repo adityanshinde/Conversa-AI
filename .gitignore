@@ -1,0 +1,36 @@
+# Local tooling and data
+.tools/
+db/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+api/.env
+api/.env.*
+!api/.env.example
+api/appsettings.Local.json
+web/.env.local
+
+# .NET
+bin/
+obj/
+TestResults/
+*.user
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+coverage/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+
+# Editors
+.vs/
+.idea/
+*.swp
