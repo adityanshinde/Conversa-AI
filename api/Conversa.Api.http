@@ -1,0 +1,44 @@
+﻿@Conversa.Api_HostAddress = http://localhost:5210
+
+### Health
+GET {{Conversa.Api_HostAddress}}/api/health
+Accept: application/json
+
+### Runtime mode (copilot provider + database target, no secrets)
+GET {{Conversa.Api_HostAddress}}/api/config
+Accept: application/json
+
+### Inbox
+GET {{Conversa.Api_HostAddress}}/api/conversations
+Accept: application/json
+
+### History for the refund fixture
+GET {{Conversa.Api_HostAddress}}/api/conversations/refund-r104/messages
+Accept: application/json
+
+### Customer follow-up (idempotent on clientMessageId)
+POST {{Conversa.Api_HostAddress}}/api/conversations/refund-r104/messages
+Content-Type: application/json
+
+{
+  "clientMessageId": "manual-1",
+  "role": "customer",
+  "text": "This is ridiculous. Where is my money?"
+}
+
+### Analysis for the current revision
+POST {{Conversa.Api_HostAddress}}/api/conversations/refund-r104/copilot/analysis
+Content-Type: application/json
+
+{
+  "revision": 2
+}
+
+### Streamed draft (SSE: delta, done, error)
+POST {{Conversa.Api_HostAddress}}/api/conversations/refund-r104/copilot/draft
+Content-Type: application/json
+
+{
+  "requestId": "manual-draft-1",
+  "revision": 2
+}
