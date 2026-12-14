@@ -1,0 +1,15 @@
+{
+  "/api": {
+    "target": "http://127.0.0.1:5211",
+    "secure": false,
+    "changeOrigin": false,
+    "logLevel": "warn"
+  },
+  "/hubs": {
+    "target": "http://127.0.0.1:5211",
+    "secure": false,
+    "ws": true,
+    "changeOrigin": false,
+    "logLevel": "warn"
+  }
+}
